@@ -8,7 +8,7 @@
 | [Connect Companion](Companion) | [Feature coverage and limits](Feature-coverage) |
 | [Download Subby 1.1.1](https://github.com/TAS-69/Subby/releases/tag/v1.1.1) | [Datapacks and API](Datapacks-and-API) |
 
-Self-hosting Companion is expected. Set its address in Minecraft before pairing. The maintainer's [Falix development server](https://subby.falix.org) is for testing, with no assurances of reliability.
+Self-hosting Companion is expected. Set its address in Minecraft before pairing. I host the [Falix development server](https://subby.falix.org) for testing only, with no assurances of reliability.
 
 [Validation](Validation) · [Building from source](Building-from-source) · [Release notes](https://github.com/TAS-69/Subby/blob/main/CHANGELOG.md)
 

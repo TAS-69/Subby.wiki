@@ -1,6 +1,6 @@
 # Feature coverage
 
-This checklist describes **1.1.1 with Companion 0.1.1**. The original 1.0.0 release is more limited. “Implemented” means present in the source and covered by relevant automated checks. The maintainer has confirmed pairing and console-to-book delivery; every optional gameplay feature has not been tested across all targets.
+This checklist describes **1.1.1 with Companion 0.1.1**. The original 1.0.0 release is more limited. “Implemented” means present in the source and covered by relevant automated checks. I have verified pairing and console-to-book delivery. Acceptance testing across every optional gameplay feature and supported version remains incomplete.
 
 | Requested area | Status and exact coverage |
 | --- | --- |
@@ -31,7 +31,7 @@ This checklist describes **1.1.1 with Companion 0.1.1**. The original 1.0.0 rele
 | Supporter registry | Implemented by Twitch user ID. Renames, first observation/recorded subscription, last event, reported months/tier, gifts received/given, Bits, moderator/VIP status, and one-entry-per-supporter book view. Figures cover recorded events, not complete historical Twitch activity. |
 | Companion service | Implemented locally/self-hostable. Browser pairing, encrypted Twitch tokens, separate installation credentials, refresh/validation, EventSub reconnects, scoped routing, durable buffering/replay, and multi-installation permission preservation. |
 | Optional chat interface | Implemented. Moderator/broadcaster pause/resume/status/last-sub commands, public book/supporter explanations, and selectable feedback styles. It currently speaks as the broadcaster. |
-| Shared hosted service | Self-hosting is expected. The maintainer provides a test/development server at https://subby.falix.org with no assurances of reliability. It is not a production service. |
+| Shared hosted service | Self-hosting is expected. I provide a test/development server at https://subby.falix.org with no assurances of reliability. It is not a production service. |
 | Dedicated SubbyBot account | Not implemented. The optional chat interface uses the connected broadcaster account; a separate bot account needs its own authorized connection. |
 
 ## Practical limits
@@ -41,5 +41,5 @@ This checklist describes **1.1.1 with Companion 0.1.1**. The original 1.0.0 rele
 - Recovery marks original subscription dates/months as unknown and skips users already represented by a subscription in that library.
 - Effects are not an exactly-once transaction with Minecraft world saves. A crash at the execution/checkpoint boundary can repeat an effect; saved book events stay deduplicated.
 - Physical targets require loaded chunks. Chests wait when full; signs have four lines. Up to 64 optional physical bindings are supported per profile.
-- The browser pairing screen was checked for loading, accessible controls, styles, and desktop overflow. The maintainer confirmed successful Twitch pairing and Companion console-to-book delivery on Falix. Paid Twitch events and every optional gameplay action have not been accepted across all targets.
+- The browser pairing screen was checked for loading, accessible controls, styles, and desktop overflow. I verified successful Twitch pairing and Companion console-to-book delivery on Falix. Paid Twitch events and every optional gameplay action have not been accepted across all targets.
 - Custom client toast rendering, automatic player-head skin linking, automatic founder attribution, outbound webhook fan-out, dedicated-bot authentication, and a production public cloud service are not claimed as implemented.

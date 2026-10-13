@@ -8,7 +8,7 @@ Self-hosting is expected. Follow the [Companion hosting guide](https://github.co
 
 Before `/subby connect`, open **Advanced → Connection settings → Companion address** and change the host. The default localhost address works only when Minecraft can reach Companion on the same computer. Optional interactions can remain off.
 
-The maintainer's [https://subby.falix.org](https://subby.falix.org) is a **test/development server** with **no assurances of reliability**. It is not a production service.
+I provide [https://subby.falix.org](https://subby.falix.org) for **development and testing only**, with **no assurances of reliability**. It is not a production service.
 
 Each profile gets its own private installation credential. Minecraft connects outward, so Companion does not need an extra inbound Minecraft port. An existing library cannot silently switch to another Twitch channel.
 

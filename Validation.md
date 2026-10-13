@@ -1,6 +1,6 @@
 # Subby 1.1.1 validation
 
-Checked on 13 October 2026. This is a stable release. The maintainer confirmed Twitch pairing and a simulated subscription reaching the Minecraft book on Falix. This does not establish paid EventSub intake or acceptance of every optional gameplay feature. The [original release validation](Release-1.0.0-validation) is preserved separately.
+Checked on 13 October 2026. This is a stable release. I verified Twitch pairing and a simulated subscription reaching the Minecraft book on Falix. This does not establish paid EventSub intake or acceptance of every optional gameplay feature. The [original release validation](Release-1.0.0-validation) is preserved separately.
 
 ## Compatibility
 
@@ -28,12 +28,12 @@ The harness does not start a complete server world. Minecraft 26.3’s written-b
 
 ## Browser and packaging
 
-The Companion pairing page and direct-link fallback were checked in a browser. The world name, code and labelled controls were present, with a 520-pixel card, buttons of at least 50 pixels, and no horizontal page overflow at a 1280-pixel desktop viewport. The maintainer confirmed working Twitch authorization on the Falix deployment.
+The Companion pairing page and direct-link fallback were checked in a browser. The world name, code and labelled controls were present, with a 520-pixel card, buttons of at least 50 pixels, and no horizontal page overflow at a 1280-pixel desktop viewport. I verified working Twitch authorization on the Falix deployment.
 
 Release packaging checks the 33 installable JARs, expected platform metadata/shared classes, absence of game/development classes and private files, and checksums. Source bundles exclude build outputs, dependencies, credentials, and local tooling. Code-comment and unwanted-file audits run before publication.
 
 ## Still requiring external acceptance
 
-The maintainer confirmed working Twitch authorization and console simulation on the development deployment. No paid Twitch subscription was used in the automated checks. Real EventSub intake and the creator’s selected optional events still need acceptance in their chosen world.
+I verified working Twitch authorization and console simulation on the development deployment. No paid Twitch subscription was used in the automated checks. Real EventSub intake and the creator’s selected optional events still need acceptance in their chosen world.
 
-The full lifecycle, rendering, redstone reset, Text Display behavior, and all lectern interactions have not been manually played across all targets. The Docker/Compose recipe is provided but was not executed here. The maintainer’s Falix deployment is a test/development server with no assurances of reliability. Self-hosting is expected. A separate bot account is not implemented.
+The full lifecycle, rendering, redstone reset, Text Display behavior, and all lectern interactions have not been manually played across all targets. The Docker/Compose recipe is provided but was not executed here. My Falix deployment is a test/development server with no assurances of reliability. Self-hosting is expected. A separate bot account is not implemented.

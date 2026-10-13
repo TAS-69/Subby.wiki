@@ -12,7 +12,7 @@ Minecraft 1.21.x uses Java 21; 26.x uses Java 25. For multiplayer, install on th
 
 In Minecraft, open `/subby` → **Advanced → Connection settings → Companion address**. Enter your service's HTTPS origin **before pairing**. The default `http://localhost:3030` works only when Minecraft can reach Companion on the same computer. Changing the host does not require enabling optional interactions.
 
-The maintainer provides [https://subby.falix.org](https://subby.falix.org) as a **test/development server**, with **no assurances of reliability**. It is not a production service.
+I provide [https://subby.falix.org](https://subby.falix.org) as a **test/development server**, with **no assurances of reliability**. It is not a production service.
 
 ## 3. Pair Twitch
 
