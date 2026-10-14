@@ -34,6 +34,6 @@ Release packaging checks the 33 installable JARs, expected platform metadata/sha
 
 ## Still requiring external acceptance
 
-I verified working Twitch authorization and console simulation on the development deployment. No paid Twitch subscription was used in the automated checks. Real EventSub intake and the creator’s selected optional events still need acceptance in their chosen world.
+I verified working Twitch authorization and console simulation on the development deployment. No paid Twitch subscription was used in the automated checks. Real EventSub intake and selected optional events still require verification.
 
 The full lifecycle, rendering, redstone reset, Text Display behavior, and all lectern interactions have not been manually played across all targets. The Docker/Compose recipe is provided but was not executed here. My Falix deployment is a test/development server with no assurances of reliability. Self-hosting is expected. A separate bot account is not implemented.
